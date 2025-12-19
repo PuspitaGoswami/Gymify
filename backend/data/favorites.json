@@ -1,0 +1,18 @@
+[
+  {
+    "userId": "PLACEHOLDER_USER_ID_1",
+    "exerciseId": "PLACEHOLDER_EXERCISE_ID_1",
+    "note": "Replace PLACEHOLDER_USER_ID_1 with actual user ObjectId and PLACEHOLDER_EXERCISE_ID_1 with actual exercise ObjectId after importing users and exercises"
+  },
+  {
+    "userId": "PLACEHOLDER_USER_ID_1",
+    "exerciseId": "PLACEHOLDER_EXERCISE_ID_2",
+    "note": "Replace PLACEHOLDER_USER_ID_1 with actual user ObjectId and PLACEHOLDER_EXERCISE_ID_2 with actual exercise ObjectId after importing users and exercises"
+  },
+  {
+    "userId": "PLACEHOLDER_USER_ID_2",
+    "exerciseId": "PLACEHOLDER_EXERCISE_ID_3",
+    "note": "Replace PLACEHOLDER_USER_ID_2 with actual user ObjectId and PLACEHOLDER_EXERCISE_ID_3 with actual exercise ObjectId after importing users and exercises"
+  }
+]
+

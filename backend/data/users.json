@@ -1,0 +1,26 @@
+[
+  {
+    "username": "admin",
+    "password": "$2b$10$juXm1.STMc1tnUfBIpk3t..qXp.SbFX4JPpRiGnE5l/lP.oQoqBUW",
+    "email": "admin@gymjunkies.com",
+    "role": "admin"
+  },
+  {
+    "username": "testuser",
+    "password": "$2b$10$juXm1.STMc1tnUfBIpk3t..qXp.SbFX4JPpRiGnE5l/lP.oQoqBUW",
+    "email": "testuser@example.com",
+    "role": "user"
+  },
+  {
+    "username": "john_doe",
+    "password": "$2b$10$juXm1.STMc1tnUfBIpk3t..qXp.SbFX4JPpRiGnE5l/lP.oQoqBUW",
+    "email": "john.doe@example.com",
+    "role": "user"
+  },
+  {
+    "username": "jane_smith",
+    "password": "$2b$10$juXm1.STMc1tnUfBIpk3t..qXp.SbFX4JPpRiGnE5l/lP.oQoqBUW",
+    "email": "jane.smith@example.com",
+    "role": "user"
+  }
+]
